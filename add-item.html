@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <input type="checkbox" id="hamburger-toggle" class="hamburger-checkbox">
+    
+    
+    <nav class="sidebar-nav">
+        <div class="logo">
+
+            <span class="logo-text">📦InventryPro</span>
+            <label for="hamburger-toggle" class="close-sidebar">
+                <i class="fas fa-times"></i>
+            </label>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="nav-item">
+                <a href="home.html">
+                    <i class="fas fa-home"></i>
+                    <span class="nav-text">Home</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="products.html">
+                    <i class="fas fa-box"></i>
+                    <span class="nav-text">Products</span>
+                </a>
+            </li>
+            <li class="nav-item active">
+                <a href="add-item.html">
+                    <i class="fas fa-chart-bar"></i>
+                    <span class="nav-text">Add Item</span>
+                </a>
+            </li>
+            
+            <li class="nav-item">
+                <a href="contact.html">
+                    <i class="fas fa-phone"></i>
+                    <span class="nav-text">Contact</span>
+                </a>
+            </li>
+        </ul>
+        
+        <div class="nav-footer">
+            <div class="user-profile">
+                <img src="#" alt="User">
+                <div class="user-info">
+                    <span class="user-name">John Doe</span>
+                    <span class="user-email">john@example.com</span>
+                </div>
+                <a href="logout.html" class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Overlay for mobile -->
+    <label for="hamburger-toggle" class="sidebar-overlay"></label>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+        <div class="top-bar">
+            <!-- Hamburger Menu Icon (3 dashes) -->
+            <label for="hamburger-toggle" class="hamburger-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </label>
+            
+            <h1>Home</h1>
+           
+        </div>
+        
+        <div class="content-container">
+            <!-- Your page content goes here -->
+            
+    </main>
+</body>
+</html>
